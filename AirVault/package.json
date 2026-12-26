@@ -1,0 +1,13 @@
+{
+  "name": "airvault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AirVault MERN stack project — Common Layout Components (Header, Footer, Button, Input, Modal, StickyCallButton)",
+  "scripts": {
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "preview": "npm --prefix client run preview",
+    "install:all": "npm --prefix client install && npm --prefix server install"
+  }
+}
