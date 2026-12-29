@@ -1,0 +1,14 @@
+{
+  "name": "airvault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AirVault MERN stack project — Task 1 (Common Layout Components) & Task 2 (Setup and Authentication)",
+  "scripts": {
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "preview": "npm --prefix client run preview",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "install:all": "npm --prefix client install && npm --prefix server install"
+  }
+}
